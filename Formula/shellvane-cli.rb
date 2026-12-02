@@ -13,7 +13,7 @@ class ShellvaneCli < Formula
   on_linux do
     depends_on arch: :x86_64
     url "https://shellvane.com/downloads/v#{version}/shellvane-cli-linux-amd64"
-    sha256 "3b37e0269fa863ef977cc6f79af8125bdfee41157639a277e52aeda26bfad9c6"
+    sha256 "ef89c96e8e61355e2708fdad697b5dbe45784371c09b6a00d87c27c2cb3747e7"
   end
 
   livecheck do
