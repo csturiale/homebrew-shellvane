@@ -1,6 +1,6 @@
 cask "shellvane" do
-  version "0.2.10"
-  sha256 "2746557a5227668ed92177632f8c893e884ba59f140e119eb98df8898dccd2a2"
+  version "0.2.11"
+  sha256 "df0d34a04ffd10b62b2d5156fe3e4621c93d0f39265d37ca9f1961a7de3a1e88"
 
   url "https://shellvane.com/downloads/v#{version}/shellvane-#{version}-macos-arm64.dmg"
   name "Shellvane"
