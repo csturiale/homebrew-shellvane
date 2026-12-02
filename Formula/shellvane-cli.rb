@@ -1,19 +1,19 @@
 class ShellvaneCli < Formula
   desc "Command-line companion of Shellvane: list and open saved hosts"
   homepage "https://shellvane.com"
-  version "0.2.11"
+  version "0.2.13"
   license :cannot_represent
 
   on_macos do
     depends_on arch: :arm64
     url "https://shellvane.com/downloads/v#{version}/shellvane-cli-macos-arm64"
-    sha256 "3259a12db78f268628ade5e5470b830615717713b5d18f3f59aa76de095bfe9e"
+    sha256 "4cd3999fd21b7ba2e2c4359076f3f7a722df7be87951afeb5bb836799938be04"
   end
 
   on_linux do
     depends_on arch: :x86_64
     url "https://shellvane.com/downloads/v#{version}/shellvane-cli-linux-amd64"
-    sha256 "ef89c96e8e61355e2708fdad697b5dbe45784371c09b6a00d87c27c2cb3747e7"
+    sha256 "e32e1a5a373889140f5a6b21d83c492d35fcd9f33dabb78c9e1750f08c4c85c8"
   end
 
   livecheck do
